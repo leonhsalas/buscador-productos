@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  overscroll-behavior: none;
+}
+
+#app {
+  min-height: 100svh;
+}
